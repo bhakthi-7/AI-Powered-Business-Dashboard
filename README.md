@@ -1,14 +1,14 @@
-**AI-Powered Business Dashboard**
+******AI-Powered Business Dashboard******
 
 
 
-**Project Overview**
+****Project Overview****
 
 Developed an end-to-end data analytics solution integrating Python, Machine Learning, and Power BI to analyze sales data and forecast future trends.
 
 
 
-**Tech Stack**
+****Tech Stack****
 
 Python (Pandas, NumPy, Scikit-learn)
 
@@ -18,7 +18,7 @@ Excel/CSV
 
 
 
-**Features**
+****Features****
 
 Data cleaning and preprocessing using Python
 
@@ -32,13 +32,13 @@ Machine Learning model for sales prediction
 
 
 
-**Prediction**
+****Prediction****
 
 Implemented a Linear Regression model to predict next month’s sales based on historical data.
 
 
 
-**Project Structure**
+****Project Structure****
 
 scripts/→ Python scripts
 
@@ -50,7 +50,7 @@ powerbi/→ Dashboard file
 
 
 
-**How to Run**
+****How to Run****
 
 Run data\_cleaning.py
 
